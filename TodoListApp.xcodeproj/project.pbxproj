@@ -1,0 +1,875 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		62E3D2452F854023000A55BD /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 62E3D2442F854023000A55BD /* WidgetKit.framework */; };
+		62E3D2472F854023000A55BD /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 62E3D2462F854023000A55BD /* SwiftUI.framework */; };
+		62E3D2702F8540A6000A55BD /* TodoListWidgetExtensionExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 62E3D2432F854023000A55BD /* TodoListWidgetExtensionExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100001 /* AppDelegate.swift */; };
+		BB000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100002 /* SceneDelegate.swift */; };
+		BB000003 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100003 /* DIContainer.swift */; };
+		BB000010 /* TodoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100010 /* TodoItem.swift */; };
+		BB000011 /* TodoRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100011 /* TodoRepositoryProtocol.swift */; };
+		BB000012 /* TodoUseCaseProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100012 /* TodoUseCaseProtocol.swift */; };
+		BB000013 /* TodoUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100013 /* TodoUseCase.swift */; };
+		BB000020 /* TodoLocalDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100020 /* TodoLocalDataSource.swift */; };
+		BB000021 /* TodoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100021 /* TodoRepository.swift */; };
+		BB000030 /* TodoListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100030 /* TodoListViewModel.swift */; };
+		BB000031 /* TodoListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100031 /* TodoListViewController.swift */; };
+		BB000032 /* TodoCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100032 /* TodoCell.swift */; };
+		BB000040 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB100040 /* Assets.xcassets */; };
+		BB000050 /* MockTodoRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100050 /* MockTodoRepository.swift */; };
+		BB000051 /* MockTodoUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100051 /* MockTodoUseCase.swift */; };
+		BB000052 /* TodoUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100052 /* TodoUseCaseTests.swift */; };
+		BB000053 /* TodoRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100053 /* TodoRepositoryTests.swift */; };
+		BB000054 /* TodoListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100054 /* TodoListViewModelTests.swift */; };
+		BB000055 /* TodoCellTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100055 /* TodoCellTests.swift */; };
+		BB000056 /* TodoListViewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100056 /* TodoListViewControllerTests.swift */; };
+		BB000060 /* TodoListApp.app in Frameworks */ = {isa = PBXBuildFile; fileRef = BB100099 /* TodoListApp.app */; };
+		BB000070 /* TodoWidgetDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB100070 /* TodoWidgetDataSource.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		62E3D23B2F853D12000A55BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BB400003 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB400010;
+			remoteInfo = TodoListWidgetExtension;
+		};
+		62E3D23D2F853D50000A55BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BB400003 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB400010;
+			remoteInfo = TodoListWidgetExtension;
+		};
+		62E3D2712F8540A6000A55BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BB400003 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 62E3D2422F854023000A55BD;
+			remoteInfo = TodoListWidgetExtensionExtension;
+		};
+		BB410002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BB400003 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB400001;
+			remoteInfo = TodoListApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		62E3D2732F8540A6000A55BD /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				62E3D2702F8540A6000A55BD /* TodoListWidgetExtensionExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		62E3D2342F85327D000A55BD /* TodoListApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TodoListApp.entitlements; sourceTree = "<group>"; };
+		62E3D2432F854023000A55BD /* TodoListWidgetExtensionExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TodoListWidgetExtensionExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		62E3D2442F854023000A55BD /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		62E3D2462F854023000A55BD /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		62E3D2692F854033000A55BD /* TodoListWidgetExtensionExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TodoListWidgetExtensionExtension.entitlements; sourceTree = "<group>"; };
+		BB100001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BB100002 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		BB100003 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		BB100010 /* TodoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoItem.swift; sourceTree = "<group>"; };
+		BB100011 /* TodoRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoRepositoryProtocol.swift; sourceTree = "<group>"; };
+		BB100012 /* TodoUseCaseProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoUseCaseProtocol.swift; sourceTree = "<group>"; };
+		BB100013 /* TodoUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoUseCase.swift; sourceTree = "<group>"; };
+		BB100020 /* TodoLocalDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoLocalDataSource.swift; sourceTree = "<group>"; };
+		BB100021 /* TodoRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoRepository.swift; sourceTree = "<group>"; };
+		BB100030 /* TodoListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoListViewModel.swift; sourceTree = "<group>"; };
+		BB100031 /* TodoListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoListViewController.swift; sourceTree = "<group>"; };
+		BB100032 /* TodoCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoCell.swift; sourceTree = "<group>"; };
+		BB100040 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB100041 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB100050 /* MockTodoRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockTodoRepository.swift; sourceTree = "<group>"; };
+		BB100051 /* MockTodoUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockTodoUseCase.swift; sourceTree = "<group>"; };
+		BB100052 /* TodoUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoUseCaseTests.swift; sourceTree = "<group>"; };
+		BB100053 /* TodoRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoRepositoryTests.swift; sourceTree = "<group>"; };
+		BB100054 /* TodoListViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoListViewModelTests.swift; sourceTree = "<group>"; };
+		BB100055 /* TodoCellTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoCellTests.swift; sourceTree = "<group>"; };
+		BB100056 /* TodoListViewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoListViewControllerTests.swift; sourceTree = "<group>"; };
+		BB100070 /* TodoWidgetDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoWidgetDataSource.swift; sourceTree = "<group>"; };
+		BB100086 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		BB100087 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		BB100098 /* TodoListAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TodoListAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB100099 /* TodoListApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TodoListApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		62E3D2572F854024000A55BD /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 62E3D2422F854023000A55BD /* TodoListWidgetExtensionExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		62E3D2482F854023000A55BD /* TodoListWidgetExtension */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (62E3D2572F854024000A55BD /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = TodoListWidgetExtension; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		62E3D2402F854023000A55BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				62E3D2472F854023000A55BD /* SwiftUI.framework in Frameworks */,
+				62E3D2452F854023000A55BD /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB200001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB200002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB000060 /* TodoListApp.app in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		62E3D2332F852FAA000A55BD /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				BB100086 /* WidgetKit.framework */,
+				BB100087 /* SwiftUI.framework */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		62E3D2362F853CFE000A55BD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				62E3D2442F854023000A55BD /* WidgetKit.framework */,
+				62E3D2462F854023000A55BD /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		BB300001 = {
+			isa = PBXGroup;
+			children = (
+				62E3D2692F854033000A55BD /* TodoListWidgetExtensionExtension.entitlements */,
+				BB300002 /* TodoListApp */,
+				BB300020 /* TodoListAppTests */,
+				62E3D2482F854023000A55BD /* TodoListWidgetExtension */,
+				BB300010 /* Products */,
+				62E3D2332F852FAA000A55BD /* Recovered References */,
+				62E3D2362F853CFE000A55BD /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		BB300002 /* TodoListApp */ = {
+			isa = PBXGroup;
+			children = (
+				62E3D2342F85327D000A55BD /* TodoListApp.entitlements */,
+				BB300003 /* App */,
+				BB300004 /* Domain */,
+				BB300007 /* Data */,
+				BB300011 /* Presentation */,
+				BB100040 /* Assets.xcassets */,
+				BB100041 /* Info.plist */,
+			);
+			path = TodoListApp;
+			sourceTree = "<group>";
+		};
+		BB300003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BB100001 /* AppDelegate.swift */,
+				BB100002 /* SceneDelegate.swift */,
+				BB100003 /* DIContainer.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BB300004 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				BB300005 /* Entities */,
+				BB300006 /* Repositories */,
+				BB300008 /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		BB300005 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				BB100010 /* TodoItem.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		BB300006 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				BB100011 /* TodoRepositoryProtocol.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		BB300007 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				BB300009 /* DataSources */,
+				BB100070 /* TodoWidgetDataSource.swift */,
+				BB300015 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BB300008 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				BB100012 /* TodoUseCaseProtocol.swift */,
+				BB100013 /* TodoUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		BB300009 /* DataSources */ = {
+			isa = PBXGroup;
+			children = (
+				BB100020 /* TodoLocalDataSource.swift */,
+			);
+			path = DataSources;
+			sourceTree = "<group>";
+		};
+		BB300010 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB100099 /* TodoListApp.app */,
+				BB100098 /* TodoListAppTests.xctest */,
+				62E3D2432F854023000A55BD /* TodoListWidgetExtensionExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BB300011 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				BB300012 /* TodoList */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		BB300012 /* TodoList */ = {
+			isa = PBXGroup;
+			children = (
+				BB300013 /* ViewModel */,
+				BB300014 /* View */,
+			);
+			path = TodoList;
+			sourceTree = "<group>";
+		};
+		BB300013 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				BB100030 /* TodoListViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		BB300014 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				BB100031 /* TodoListViewController.swift */,
+				BB100032 /* TodoCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		BB300015 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				BB100021 /* TodoRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		BB300020 /* TodoListAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				BB300021 /* Mocks */,
+				BB300022 /* Domain */,
+				BB300023 /* Data */,
+				BB300024 /* Presentation */,
+			);
+			path = TodoListAppTests;
+			sourceTree = "<group>";
+		};
+		BB300021 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				BB100050 /* MockTodoRepository.swift */,
+				BB100051 /* MockTodoUseCase.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		BB300022 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				BB100052 /* TodoUseCaseTests.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		BB300023 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				BB100053 /* TodoRepositoryTests.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BB300024 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				BB100054 /* TodoListViewModelTests.swift */,
+				BB100055 /* TodoCellTests.swift */,
+				BB100056 /* TodoListViewControllerTests.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		62E3D2422F854023000A55BD /* TodoListWidgetExtensionExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 62E3D2582F854024000A55BD /* Build configuration list for PBXNativeTarget "TodoListWidgetExtensionExtension" */;
+			buildPhases = (
+				62E3D23F2F854023000A55BD /* Sources */,
+				62E3D2402F854023000A55BD /* Frameworks */,
+				62E3D2412F854023000A55BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				62E3D2482F854023000A55BD /* TodoListWidgetExtension */,
+			);
+			name = TodoListWidgetExtensionExtension;
+			packageProductDependencies = (
+			);
+			productName = TodoListWidgetExtensionExtension;
+			productReference = 62E3D2432F854023000A55BD /* TodoListWidgetExtensionExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		BB400001 /* TodoListApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB600002 /* Build configuration list for PBXNativeTarget "TodoListApp" */;
+			buildPhases = (
+				BB500001 /* Sources */,
+				BB200001 /* Frameworks */,
+				BB500002 /* Resources */,
+				62E3D2732F8540A6000A55BD /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				62E3D23C2F853D12000A55BD /* PBXTargetDependency */,
+				62E3D23E2F853D50000A55BD /* PBXTargetDependency */,
+				62E3D2722F8540A6000A55BD /* PBXTargetDependency */,
+			);
+			name = TodoListApp;
+			productName = TodoListApp;
+			productReference = BB100099 /* TodoListApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB400002 /* TodoListAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB600003 /* Build configuration list for PBXNativeTarget "TodoListAppTests" */;
+			buildPhases = (
+				BB500003 /* Sources */,
+				BB200002 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BB410001 /* PBXTargetDependency */,
+			);
+			name = TodoListAppTests;
+			productName = TodoListAppTests;
+			productReference = BB100098 /* TodoListAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BB400003 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					62E3D2422F854023000A55BD = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					BB400001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					BB400002 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = BB400001;
+					};
+				};
+			};
+			buildConfigurationList = BB600001 /* Build configuration list for PBXProject "TodoListApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ko;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ko,
+				Base,
+			);
+			mainGroup = BB300001;
+			productRefGroup = BB300010 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BB400001 /* TodoListApp */,
+				BB400002 /* TodoListAppTests */,
+				62E3D2422F854023000A55BD /* TodoListWidgetExtensionExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		62E3D2412F854023000A55BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB500002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB000040 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		62E3D23F2F854023000A55BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB500001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB000001 /* AppDelegate.swift in Sources */,
+				BB000002 /* SceneDelegate.swift in Sources */,
+				BB000003 /* DIContainer.swift in Sources */,
+				BB000010 /* TodoItem.swift in Sources */,
+				BB000011 /* TodoRepositoryProtocol.swift in Sources */,
+				BB000012 /* TodoUseCaseProtocol.swift in Sources */,
+				BB000013 /* TodoUseCase.swift in Sources */,
+				BB000020 /* TodoLocalDataSource.swift in Sources */,
+				BB000070 /* TodoWidgetDataSource.swift in Sources */,
+				BB000021 /* TodoRepository.swift in Sources */,
+				BB000030 /* TodoListViewModel.swift in Sources */,
+				BB000031 /* TodoListViewController.swift in Sources */,
+				BB000032 /* TodoCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB500003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BB000050 /* MockTodoRepository.swift in Sources */,
+				BB000051 /* MockTodoUseCase.swift in Sources */,
+				BB000052 /* TodoUseCaseTests.swift in Sources */,
+				BB000053 /* TodoRepositoryTests.swift in Sources */,
+				BB000054 /* TodoListViewModelTests.swift in Sources */,
+				BB000055 /* TodoCellTests.swift in Sources */,
+				BB000056 /* TodoListViewControllerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		62E3D23C2F853D12000A55BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			targetProxy = 62E3D23B2F853D12000A55BD /* PBXContainerItemProxy */;
+		};
+		62E3D23E2F853D50000A55BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			targetProxy = 62E3D23D2F853D50000A55BD /* PBXContainerItemProxy */;
+		};
+		62E3D2722F8540A6000A55BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 62E3D2422F854023000A55BD /* TodoListWidgetExtensionExtension */;
+			targetProxy = 62E3D2712F8540A6000A55BD /* PBXContainerItemProxy */;
+		};
+		BB410001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB400001 /* TodoListApp */;
+			targetProxy = BB410002 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		62E3D2592F854024000A55BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = TodoListWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HNQNBK5T5H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TodoListWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TodoListWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.channooripark.TodoListApp.TodoListWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		62E3D25A2F854024000A55BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = TodoListWidgetExtensionExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HNQNBK5T5H;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TodoListWidgetExtension/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = TodoListWidgetExtension;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.channooripark.TodoListApp.TodoListWidgetExtension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB700001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BB700002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BB700003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TodoListApp/TodoListApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HNQNBK5T5H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TodoListApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.channooripark.TodoListApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB700004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = TodoListApp/TodoListApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HNQNBK5T5H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TodoListApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.channooripark.TodoListApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BB700005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HNQNBK5T5H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.todolistapp.TodoListAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TodoListApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TodoListApp";
+			};
+			name = Debug;
+		};
+		BB700006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HNQNBK5T5H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.todolistapp.TodoListAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TodoListApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TodoListApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		62E3D2582F854024000A55BD /* Build configuration list for PBXNativeTarget "TodoListWidgetExtensionExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62E3D2592F854024000A55BD /* Debug */,
+				62E3D25A2F854024000A55BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB600001 /* Build configuration list for PBXProject "TodoListApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB700001 /* Debug */,
+				BB700002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB600002 /* Build configuration list for PBXNativeTarget "TodoListApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB700003 /* Debug */,
+				BB700004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB600003 /* Build configuration list for PBXNativeTarget "TodoListAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB700005 /* Debug */,
+				BB700006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BB400003 /* Project object */;
+}
